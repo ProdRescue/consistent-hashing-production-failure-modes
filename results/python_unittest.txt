@@ -1,0 +1,57 @@
+test_bounded_reference_is_single_threaded_check_then_act (test_hashes.HashAlgorithmTests.test_bounded_reference_is_single_threaded_check_then_act) ... ok
+test_capacity_formula_matches_published_regime_c (test_hashes.HashAlgorithmTests.test_capacity_formula_matches_published_regime_c) ... ok
+test_jump_hash_stays_inside_bucket_range (test_hashes.HashAlgorithmTests.test_jump_hash_stays_inside_bucket_range) ... ok
+test_lookups_are_deterministic_and_owned (test_hashes.HashAlgorithmTests.test_lookups_are_deterministic_and_owned) ... ok
+test_key_published_figures (test_results.PublishedResultTests.test_key_published_figures) ... ok
+test_rerun_matches_original_csv_files (test_results.PublishedResultTests.test_rerun_matches_original_csv_files) ... ok
+test_rerun_matches_original_published_json (test_results.PublishedResultTests.test_rerun_matches_original_published_json) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 82.077s
+
+OK
+Running Regime A: Uniform Key Distribution...
+  N= 32 | Classic Ring (1 vnode)       | CV=143.20% | Max/Avg=6.841x
+  N= 32 | Ring (50 vnodes)             | CV= 15.32% | Max/Avg=1.470x
+  N= 32 | Ring (160 vnodes / Ketama)   | CV=  7.55% | Max/Avg=1.177x
+  N= 32 | Ring (500 vnodes)            | CV=  6.04% | Max/Avg=1.114x
+  N= 32 | Rendezvous (HRW)             | CV=  2.31% | Max/Avg=1.058x
+  N= 32 | Jump Consistent Hash         | CV=  1.74% | Max/Avg=1.038x
+  N= 32 | Maglev (M=65537)             | CV=  1.49% | Max/Avg=1.022x
+  N= 64 | Classic Ring (1 vnode)       | CV=105.98% | Max/Avg=4.364x
+  N= 64 | Ring (50 vnodes)             | CV= 13.84% | Max/Avg=1.350x
+  N= 64 | Ring (160 vnodes / Ketama)   | CV=  8.58% | Max/Avg=1.223x
+  N= 64 | Ring (500 vnodes)            | CV=  5.21% | Max/Avg=1.104x
+  N= 64 | Rendezvous (HRW)             | CV=  2.84% | Max/Avg=1.069x
+  N= 64 | Jump Consistent Hash         | CV=  2.64% | Max/Avg=1.046x
+  N= 64 | Maglev (M=65537)             | CV=  2.20% | Max/Avg=1.050x
+  N=128 | Classic Ring (1 vnode)       | CV=106.91% | Max/Avg=5.786x
+  N=128 | Ring (50 vnodes)             | CV= 13.99% | Max/Avg=1.495x
+  N=128 | Ring (160 vnodes / Ketama)   | CV=  9.09% | Max/Avg=1.219x
+  N=128 | Ring (500 vnodes)            | CV=  5.44% | Max/Avg=1.142x
+  N=128 | Rendezvous (HRW)             | CV=  3.63% | Max/Avg=1.084x
+  N=128 | Jump Consistent Hash         | CV=  3.64% | Max/Avg=1.083x
+  N=128 | Maglev (M=65537)             | CV=  3.67% | Max/Avg=1.083x
+
+Running Regime B: Zipfian Hot-Key Skew...
+  alpha=0.00 (top1= 0.01%) | Ring160 Max/Avg=1.26x | Bounded(1.25) Max/Avg=1.12x | Spill=14.37%
+  alpha=0.70 (top1= 2.00%) | Ring160 Max/Avg=2.31x | Bounded(1.25) Max/Avg=1.27x | Spill=17.31%
+  alpha=0.99 (top1= 9.78%) | Ring160 Max/Avg=7.13x | Bounded(1.25) Max/Avg=1.28x | Spill=32.67%
+  alpha=1.20 (top1=20.84%) | Ring160 Max/Avg=13.92x | Bounded(1.25) Max/Avg=1.28x | Spill=50.96%
+
+Running Regime C: Bounded-Load Sensitivity Analysis (alpha = 0.99)...
+  c=1.05      | EpochPeak= 1.05x | CumMax/Avg= 1.05x | Spill=36.12% | MaxChain=31 | CacheHit=85.49%
+  c=1.1       | EpochPeak= 1.10x | CumMax/Avg= 1.10x | Spill=33.75% | MaxChain=19 | CacheHit=87.01%
+  c=1.25      | EpochPeak= 1.25x | CumMax/Avg= 1.25x | Spill=28.27% | MaxChain=13 | CacheHit=89.67%
+  c=1.5       | EpochPeak= 1.50x | CumMax/Avg= 1.50x | Spill=22.25% | MaxChain= 7 | CacheHit=91.64%
+  c=2.0       | EpochPeak= 2.00x | CumMax/Avg= 2.00x | Spill=15.14% | MaxChain= 5 | CacheHit=93.14%
+  c=unbounded | EpochPeak= 8.45x | CumMax/Avg= 7.06x | Spill= 0.00% | MaxChain= 0 | CacheHit=94.60%
+
+Running Regime D: Node Failure / Churn Remapping (N = 64 -> 63)...
+  Classic Ring (1 vnode)       | Mid-node drop:  0.387% | Tail-node drop:  3.135% (opt: 1.5625%)
+  Ring (160 vnodes / Ketama)   | Mid-node drop:  1.533% | Tail-node drop:  1.628% (opt: 1.5625%)
+  Rendezvous (HRW)             | Mid-node drop:  1.529% | Tail-node drop:  1.557% (opt: 1.5625%)
+  Maglev (M=65537)             | Mid-node drop:  2.113% | Tail-node drop:  2.020% (opt: 1.5625%)
+  Jump Consistent Hash         | Mid-node drop: 73.638% | Tail-node drop:  1.531% (opt: 1.5625%)
+
+Saved results.json and CSV files to /tmp/tmp45xchjo6

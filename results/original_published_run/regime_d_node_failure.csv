@@ -1,0 +1,6 @@
+algorithm,theoretical_opt_pct,mid_node_removal_remap_pct,tail_node_removal_remap_pct
+Classic Ring (1 vnode),1.5625,0.387,3.135
+Ring (160 vnodes / Ketama),1.5625,1.533,1.628
+Rendezvous (HRW),1.5625,1.529,1.557
+Maglev (M=65537),1.5625,2.113,2.02
+Jump Consistent Hash,1.5625,73.638,1.531

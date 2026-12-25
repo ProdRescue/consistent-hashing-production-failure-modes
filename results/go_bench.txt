@@ -1,0 +1,22 @@
+goos: linux
+goarch: amd64
+pkg: github.com/ProdRescue/consistent-hashing-production-failure-modes/go
+cpu: Intel(R) Xeon(R) Processor
+BenchmarkLookup/Ring160_N64-8         	29325244	        20.48 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/BoundedRing160_N64-8  	28661991	        21.44 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/RendezvousHRW_N64-8   	 3663722	       165.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/JumpHash_N64-8        	16185270	        36.88 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Maglev65537_N64-8     	189638256	         3.172 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Ring160_N512-8        	19998361	        29.95 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/BoundedRing160_N512-8 	20305377	        29.65 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/RendezvousHRW_N512-8  	  675123	       911.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/JumpHash_N512-8       	11695203	        50.97 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Maglev65537_N512-8    	187507833	         3.138 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBuild/Build_Ring160_N64-8    	     162	   3656892 ns/op	  655748 B/op	   20485 allocs/op
+BenchmarkBuild/Build_Maglev65537_N64-8         	     208	   2839924 ns/op	  673315 B/op	       6 allocs/op
+BenchmarkBuild/Build_Ring160_N512-8            	      16	  31797542 ns/op	 5245731 B/op	  163852 allocs/op
+BenchmarkBuild/Build_Maglev65537_N512-8        	     174	   3308307 ns/op	  684065 B/op	       6 allocs/op
+BenchmarkAtomicReserve/AtomicBoundedRing160_N64-8         	24990618	        24.47 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAtomicReserve/AtomicBoundedRing160_N512-8        	17999647	        34.11 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/ProdRescue/consistent-hashing-production-failure-modes/go	11.784s

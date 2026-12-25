@@ -1,0 +1,20 @@
+goos: linux
+goarch: amd64
+pkg: prodrescue/chbench
+cpu: Intel(R) Xeon(R) Processor
+BenchmarkLookup/Ring160_N64-8         	31380140	        19.17 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/BoundedRing160_N64-8  	27455365	        21.84 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/RendezvousHRW_N64-8   	 3882973	       154.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/JumpHash_N64-8        	16218438	        36.77 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Maglev65537_N64-8     	191485242	         3.136 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Ring160_N512-8        	21507189	        28.44 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/BoundedRing160_N512-8 	19884553	        30.07 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/RendezvousHRW_N512-8  	  673333	       884.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/JumpHash_N512-8       	11838114	        50.29 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLookup/Maglev65537_N512-8    	191386852	         3.136 ns/op	       0 B/op	       0 allocs/op
+BenchmarkBuild/Build_Ring160_N64-8    	     174	   3434410 ns/op	  655743 B/op	   20485 allocs/op
+BenchmarkBuild/Build_Maglev65537_N64-8         	     212	   2813168 ns/op	  673312 B/op	       6 allocs/op
+BenchmarkBuild/Build_Ring160_N512-8            	      19	  31195220 ns/op	 5245694 B/op	  163852 allocs/op
+BenchmarkBuild/Build_Maglev65537_N512-8        	     181	   3317895 ns/op	  684065 B/op	       6 allocs/op
+PASS
+ok  	prodrescue/chbench	10.438s

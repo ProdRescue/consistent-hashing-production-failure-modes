@@ -1,0 +1,15 @@
+{
+  "captured_at_local": "2026-12-25 23:04:38 +03",
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.12.115+",
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "logical_cpus": 8,
+  "go_version": "go version go1.27.3 linux/amd64",
+  "python_version": "3.13.5",
+  "numpy_version": "2.5.5",
+  "matplotlib_version": "3.11.2",
+  "memory_gib": "15.6",
+  "go_ring_entry_sizeof_bytes": 16,
+  "notes": "Lookup latencies are specific to this CPU, OS, and Go toolchain. They are not universal hardware constants. Python simulation outputs are deterministic for the fixed seeds. The Go ring entry is a uint64 hash plus a uint16 index; unsafe.Sizeof reports 16 bytes because of alignment, while a packed 8+2 layout would be 10 bytes."
+}
